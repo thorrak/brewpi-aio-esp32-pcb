@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "brewpi-aio-eagle-import")(type "KiCad")(uri "${KIPRJMOD}/brewpi-aio-eagle-import.kicad_sym")(options "")(descr ""))
+)
